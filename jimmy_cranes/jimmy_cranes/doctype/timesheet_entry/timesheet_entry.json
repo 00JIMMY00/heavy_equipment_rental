@@ -1,0 +1,62 @@
+{
+  "doctype": "DocType",
+  "name": "Timesheet Entry",
+  "module": "Jimmy Cranes",
+  "fields": [
+    {
+      "fieldname": "work_date",
+      "label": "Work Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "crane",
+      "label": "Crane",
+      "fieldtype": "Link",
+      "options": "Crane",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "crane_operator",
+      "label": "Crane Operator",
+      "fieldtype": "Link",
+      "options": "Crane Operator",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "working_hours",
+      "label": "Working Hours",
+      "fieldtype": "Float",
+      "reqd": 1,
+      "in_list_view": 1,
+      "non_negative": 1
+    },
+    {
+      "fieldname": "overtime_hours",
+      "label": "Overtime Hours",
+      "fieldtype": "Float",
+      "default": "0",
+      "in_list_view": 1,
+      "non_negative": 1
+    }
+  ],
+  "field_order": [
+    "work_date",
+    "crane",
+    "crane_operator",
+    "working_hours",
+    "overtime_hours"
+  ],
+  "permissions": [],
+  "engine": "InnoDB",
+  "editable_grid": 1,
+  "istable": 1,
+  "grid_page_length": 100,
+  "allow_rename": 1,
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "links": []
+}

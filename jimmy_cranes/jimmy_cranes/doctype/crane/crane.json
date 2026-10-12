@@ -1,0 +1,110 @@
+{
+  "doctype": "DocType",
+  "name": "Crane",
+  "module": "Jimmy Cranes",
+  "engine": "InnoDB",
+  "field_order": [
+    "naming_series",
+    "crane_name",
+    "model",
+    "capacity_tons",
+    "ownership_type",
+    "status"
+  ],
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "CR-.#####",
+      "default": "CR-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "crane_name",
+      "label": "Crane Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "model",
+      "label": "Model",
+      "fieldtype": "Data",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "capacity_tons",
+      "label": "Capacity (Tons)",
+      "fieldtype": "Int",
+      "non_negative": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "ownership_type",
+      "label": "Ownership Type",
+      "fieldtype": "Select",
+      "options": "Owned\nRented\nOther",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Available\nAssigned\nMaintenance\nInactive",
+      "default": "Available",
+      "reqd": 1,
+      "in_list_view": 1,
+      "in_standard_filter": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Projects Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Projects User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "autoname": "naming_series:",
+  "title_field": "crane_name",
+  "show_title_field_in_link": 1,
+  "search_fields": "crane_name, model",
+  "allow_rename": 1,
+  "allow_import": 1,
+  "grid_page_length": 50,
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "links": []
+}

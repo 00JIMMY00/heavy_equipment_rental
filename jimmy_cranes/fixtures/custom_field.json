@@ -1,0 +1,15 @@
+[
+  {
+    "doctype": "Custom Field",
+    "name": "Project-crane_rental_status",
+    "dt": "Project",
+    "fieldname": "crane_rental_status",
+    "label": "Crane Rental Status",
+    "fieldtype": "Select",
+    "options": "Draft\nConfirmed\nIn Progress\nCompleted\nClosed\nCancelled",
+    "default": "Draft",
+    "insert_after": "status",
+    "in_list_view": 1,
+    "in_standard_filter": 1
+  }
+]

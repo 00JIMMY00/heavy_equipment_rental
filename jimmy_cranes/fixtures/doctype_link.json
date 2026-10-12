@@ -1,0 +1,24 @@
+[
+  {
+    "doctype": "DocType Link",
+    "name": "project-crane-assignment-link",
+    "parent": "Project",
+    "parenttype": "Customize Form",
+    "parentfield": "links",
+    "custom": 1,
+    "link_doctype": "Crane Assignment",
+    "link_fieldname": "project",
+    "group": "Crane Rental"
+  },
+  {
+    "doctype": "DocType Link",
+    "name": "project-crane-timesheet-link",
+    "parent": "Project",
+    "parenttype": "Customize Form",
+    "parentfield": "links",
+    "custom": 1,
+    "link_doctype": "Crane Timesheet",
+    "link_fieldname": "project",
+    "group": "Crane Rental"
+  }
+]

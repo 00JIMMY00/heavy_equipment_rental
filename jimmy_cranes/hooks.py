@@ -253,3 +253,22 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# Project and Customer are supplied by ERPNext. Crane and Crane Operator
+# are app-owned master DocTypes; only the Project extension is a fixture.
+required_apps = ["erpnext"]
+fixtures = [
+	{"dt": "Custom Field", "filters": [["name", "=", "Project-crane_rental_status"]]},
+	{"dt": "DocType Link", "filters": [["name", "in", [
+		"project-crane-assignment-link", "project-crane-timesheet-link",
+	]]]},
+]
+
+doc_events = {
+	"Project": {"validate": "jimmy_cranes.jimmy_cranes.validation.validate_project_dates"},
+	"Crane Assignment": {"validate": "jimmy_cranes.jimmy_cranes.validation.validate_crane_assignment"},
+	"Crane Timesheet": {"validate": "jimmy_cranes.jimmy_cranes.validation.validate_crane_timesheet"},
+}
+
+
+doctype_js = {"Project": "public/js/project.js"}

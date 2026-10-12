@@ -1,0 +1,91 @@
+{
+  "doctype": "DocType",
+  "name": "Crane Assignment",
+  "module": "Jimmy Cranes",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "CASG-.YYYY.-.#####",
+      "default": "CASG-.YYYY.-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "project",
+      "label": "Project",
+      "fieldtype": "Link",
+      "options": "Project",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\nConfirmed\nIn Progress\nCompleted\nCancelled",
+      "default": "Draft",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "assigned_cranes",
+      "label": "Assigned Cranes",
+      "fieldtype": "Table",
+      "options": "Assigned Crane"
+    }
+  ],
+  "field_order": [
+    "naming_series",
+    "project",
+    "status",
+    "assigned_cranes"
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Projects Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Projects User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "engine": "InnoDB",
+  "editable_grid": 0,
+  "istable": 0,
+  "grid_page_length": 50,
+  "allow_rename": 1,
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "links": [],
+  "autoname": "naming_series:"
+}
