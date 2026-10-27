@@ -4,11 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Rental Calendar</title>
-    <script type="module" crossorigin src="/assets/heavy_equipment_rental/frontend/assets/index-z4vQYvL6.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/heavy_equipment_rental/frontend/assets/index-B1luBc1H.css">
+    <link rel="icon" href="/assets/heavy_equipment_rental/branding/favicon.ico" />
+    <style>
+      .her-startup-loader { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; background: #f5f6f7; color: #596572; font: 14px system-ui, sans-serif; }
+      .her-startup-loader img { display: block; width: min(240px, 65vw); height: auto; }
+    </style>
+    <script type="module" crossorigin src="/assets/heavy_equipment_rental/frontend/assets/index-BqrgpYx9.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/heavy_equipment_rental/frontend/assets/index-ZP8sKv-I.css">
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app"><div class="her-startup-loader" role="status"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/heavy_equipment_rental/branding/crane-loader-still.png" /><img src="/assets/heavy_equipment_rental/branding/crane-loader.gif" width="480" height="405" alt="" /></picture><span>Loading…</span></div></div>
   
           <script>
               {% for key in boot %}

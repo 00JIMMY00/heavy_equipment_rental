@@ -1,0 +1,91 @@
+/* Reuse native loading containers and lifecycles; never intercept requests.
+   Shared with login so post-login splash uses the same actual GIF. */
+html:root {
+  --her-loader-image: url("/assets/heavy_equipment_rental/branding/crane-loader.gif");
+}
+@media (prefers-reduced-motion: reduce) {
+  html:root { --her-loader-image: url("/assets/heavy_equipment_rental/branding/crane-loader-still.png"); }
+}
+html body .splash {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 28px;
+  border: 1px solid var(--border-color, #dce1e5);
+  border-radius: 16px;
+  background: var(--card-bg, #fff);
+  box-shadow: 0 12px 40px rgba(32, 37, 43, .07);
+}
+html body .splash img {
+  content: var(--her-loader-image);
+  width: min(260px, 65vw);
+  height: auto;
+  max-width: min(260px, 65vw) !important;
+  max-height: 50vh !important;
+  aspect-ratio: 480 / 405;
+  object-fit: contain;
+}
+html body #freeze .freeze-message-container {
+  background: var(--bg-color);
+  color: var(--text-color);
+  text-align: center;
+  padding: 16px;
+}
+html body #freeze .freeze-message {
+  padding: 24px 32px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--her-shadow);
+}
+html body #freeze .freeze-message .lead { margin-bottom: 0; font-size: 14px; }
+html body #freeze .freeze-message::before,
+html body .frappe-list .list-loading::before,
+html body .widget .list-loading-state::before,
+html body .widget .chart-loading-state:has(+ .chart-loading-state)::before,
+html body .search-dialog .loading-state::before,
+html body .workspace-skeleton::before,
+html body .workspace-sidebar-skeleton::before {
+  content: "";
+  display: block;
+  flex-shrink: 0;
+  width: min(200px, 55vw, 36vh);
+  aspect-ratio: 480 / 405;
+  margin: 0 auto 16px;
+  background: var(--her-loader-image) center / contain no-repeat;
+}
+html body .widget .list-loading-state,
+html body .widget .chart-loading-state:has(+ .chart-loading-state) {
+  flex-direction: column;
+  text-align: center;
+}
+html body .widget .list-loading-state::before,
+html body .widget .chart-loading-state:has(+ .chart-loading-state)::before,
+html body .search-dialog .loading-state::before {
+  width: min(104px, 60%);
+  margin-bottom: 8px;
+}
+/* Query Report's loading wrapper directly precedes .report-wrapper.
+   Do not replace identical artwork used by its separate empty/error state. */
+html body[data-route^="query-report"] .layout-main-section > div:has(+ .report-wrapper) .null-state {
+  content: var(--her-loader-image);
+  width: min(200px, 55vw);
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
+  aspect-ratio: 480 / 405;
+}
+html body .workspace-skeleton,
+html body .workspace-sidebar-skeleton {
+  position: relative;
+  min-height: 260px;
+}
+html body .workspace-skeleton > *,
+html body .workspace-sidebar-skeleton > * { visibility: hidden; }
+html body .workspace-skeleton::before,
+html body .workspace-sidebar-skeleton::before {
+  position: absolute;
+  top: 80px;
+  inset-inline: 0;
+}
+html body .workspace-sidebar-skeleton::before { width: 104px; }

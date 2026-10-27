@@ -1,6 +1,6 @@
 # Heavy Equipment Rental
 
-Crane rentals for Frappe/ERPNext. Install `arab_erp_theme` first; it supplies the site branding and shared expense models. The **Crane Operations** workspace starts with a **Crane Assignment** or a **Crane Timesheet**. ERPNext's native Project is independent of this workflow.
+Crane rentals for Frappe/ERPNext. Install `arab_erp_theme` first; it supplies the shared expense models. HER owns its industrial branding and loading assets; see [docs/THEME.md](docs/THEME.md). The **Crane Operations** workspace starts with a **Crane Assignment** or a **Crane Timesheet**. ERPNext's native Project is independent of this workflow.
 
 ## Workflow
 
@@ -36,7 +36,7 @@ Extend the Assignment explicitly if work continues beyond its booked dates. The 
 
 On migration, existing Crane Project or native Project references are used once to populate Assignment customer, company, and location, and to link historical Timesheets to Assignments. A legacy project name becomes the location when no separate location existed. Review those locations and any old overlapping bookings or zero rates before invoicing historical work. The custom Crane Project DocType is removed after migration; ERPNext's native Project DocType is unchanged. Existing signed Timesheet uploads move to the new hard-copy attachment field. Previous Year reference prices move to a hidden legacy field on Crane.
 
-Existing rental Expense Types migrate to `arab_erp_theme` Expense Entry Types, and existing Expense Entry amounts move into the shared expense rows. The app removes its own Expense Type and Expense Entry DocTypes and its branding assets. Site branding previously set by this app is handed to `arab_erp_theme`; unrelated custom branding is preserved.
+Existing rental Expense Types migrate to `arab_erp_theme` Expense Entry Types, and existing Expense Entry amounts move into the shared expense rows. Earlier migrations removed the rental-owned expense DocTypes and handed prior branding to `arab_erp_theme`. HER now owns its industrial branding and assets, while preserving custom uploaded branding.
 
 A database backup is recommended before migrating a site. Run:
 

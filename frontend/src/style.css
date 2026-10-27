@@ -6,3 +6,12 @@
 .calendar-scope{display:flex;align-items:center;gap:6px;min-height:36px;padding:5px 9px 5px 12px;border:1px solid #bdd7f5;border-radius:9px;background:#ebf4ff;color:#4b6f8d;font-size:11px;font-weight:650}
 .calendar-scope strong{max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#1254a6}
 .calendar-scope button{border:0;background:transparent;color:#1254a6;font-size:18px;line-height:1;cursor:pointer}
+
+/* Local busy artwork follows the existing loading refs and never captures clicks. */
+.calendar-frame, .timeline-scroll { position: relative; }
+.calendar-frame .her-loading-region, .timeline-scroll .her-loading-region {
+  position: absolute; inset: 0; z-index: 15; min-height: 0;
+  display: flex; align-items: center; justify-content: center; pointer-events: none;
+}
+/* The branded indicator replaces CalendarAgenda's own spinner visually. */
+.calendar-frame[aria-busy="true"] svg.fui-spinner { visibility: hidden; }

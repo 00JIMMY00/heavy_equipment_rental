@@ -1,4 +1,5 @@
 <script setup>
+import BrandedLoader from './BrandedLoader.vue'
 import { computed, nextTick, onMounted, ref } from 'vue'
 import { Calendar } from 'frappe-ui/experimental'
 import { FrappeUIProvider } from 'frappe-ui'
@@ -117,6 +118,7 @@ function dateLabel(event) {
       </div>
       <div v-if="error" class="error" role="alert">{{ error }} <button type="button" @click="loadRange()">Try again</button></div>
       <div class="calendar-frame" :aria-busy="loading">
+        <div v-if="loading" class="her-loading-region"><BrandedLoader /></div>
         <Calendar ref="calendar" :events="filteredEvents" :loading="loading" :config="{ defaultMode: 'Month', isEditMode: false, weekends: ['friday', 'saturday'], timeFormat: '12h' }" @range-change="loadRange">
           <template #event-popover-content="{ calendarEvent, close }">
             <div class="event-detail">

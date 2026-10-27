@@ -1,0 +1,190 @@
+/* Desk presentation only: retain native sizing, routes, order and visibility. */
+html body[data-route] .navbar {
+  box-shadow: 0 3px 14px rgba(32, 37, 43, .12);
+  border-bottom-color: #424a53;
+}
+html body .navbar .navbar-home { display: flex; align-items: center; }
+html body .navbar .navbar-home .app-logo {
+  width: auto;
+  height: 40px;
+  max-width: 72px;
+  max-height: 40px;
+  object-fit: contain;
+}
+html body .navbar #navbar-breadcrumbs a,
+html body .navbar #navbar-breadcrumbs li,
+html body .navbar .navbar-nav > .nav-item > .nav-link,
+html body .navbar .navbar-nav > .nav-item > .nav-link.text-muted {
+  color: #edf0f3 !important;
+}
+html body .navbar #navbar-breadcrumbs a:hover,
+html body .navbar .navbar-nav > .nav-item > .nav-link:hover { color: #f5b800 !important; }
+html body .navbar #navbar-breadcrumbs a::before { filter: brightness(0) invert(1); }
+html body .navbar .navbar-nav > .nav-item > .nav-link svg,
+html body .navbar .search-bar svg { --icon-stroke: #edf0f3; stroke: #edf0f3; }
+html body .navbar .search-bar input {
+  background: #30373f;
+  color: #f5f6f7;
+  border: 1px solid #596572;
+  border-radius: 8px;
+}
+html body .navbar .search-bar input::placeholder { color: #c7cfd6; }
+
+/* Inset navigation rows correct Desk's native negative margins visually.
+   Keep every workspace, nested item, collapse control and edit control in place. */
+html body .desk-sidebar {
+  box-sizing: border-box;
+  padding: 14px 10px 10px;
+  background: linear-gradient(165deg, #282f37, #20252b 65%);
+  border: 1px solid #343d47;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(22, 28, 35, .08);
+  --text-color: #e7ecf1;
+  --heading-color: #f5f6f7;
+  --text-muted: #aab6c2;
+  --text-light: #aab6c2;
+  --icon-stroke: #aab6c2;
+  --sidebar-select-color: #343d47;
+}
+html body .desk-sidebar .standard-sidebar-label {
+  color: #aab6c2;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  padding: 0 8px 8px;
+  text-align: start;
+}
+html body .desk-sidebar .standard-sidebar-section { margin-bottom: 12px; }
+html body .desk-sidebar .standard-sidebar-section > .sidebar-item-container {
+  margin-inline: 0;
+}
+html body .desk-sidebar .sidebar-item-container .sidebar-item-container {
+  margin-inline-start: 10px;
+  margin-inline-end: 0;
+}
+html body .desk-sidebar .standard-sidebar-item {
+  min-height: 34px;
+  margin-bottom: 3px;
+  border-radius: 7px;
+  color: #e7ecf1;
+  font-size: 12px;
+  font-weight: 450;
+  transition: background-color .15s ease, color .15s ease;
+}
+html body .desk-sidebar .standard-sidebar-item .item-anchor {
+  align-items: center;
+  padding: 8px;
+  min-width: 0;
+}
+html body .desk-sidebar .standard-sidebar-item svg {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-inline-end: 8px;
+}
+html body .desk-sidebar .standard-sidebar-item .sidebar-item-control svg {
+  margin-inline-end: 0;
+  width: 12px;
+  height: 12px;
+}
+html body .desk-sidebar .standard-sidebar-item .sidebar-item-control .drop-icon {
+  padding-inline: 3px 8px;
+}
+html body .desk-sidebar .standard-sidebar-item:hover {
+  background: #343d47;
+  color: #fff;
+  --icon-stroke: #e7ecf1;
+}
+html body .desk-sidebar .standard-sidebar-item.selected {
+  background: linear-gradient(90deg, rgba(245, 184, 0, .18), rgba(245, 184, 0, .10));
+  color: #ffcf47;
+  box-shadow: inset 3px 0 #f5b800;
+  font-weight: 600;
+  --icon-stroke: #ffcf47;
+  --icon-fill: #ffcf47;
+}
+html[dir="rtl"] body .desk-sidebar .standard-sidebar-item.selected {
+  box-shadow: inset -3px 0 #f5b800;
+}
+html body .desk-sidebar .standard-sidebar-item.selected a { color: inherit; }
+html body .desk-sidebar .standard-sidebar-item:focus-within {
+  outline: 2px solid #f5b800;
+  outline-offset: -2px;
+}
+html body .page-head .title-text { color: var(--heading-color); }
+html body .layout-main-section.frappe-card,
+html body .frappe-card,
+html body .widget,
+html body .modal-content {
+  border-radius: 10px;
+  border-color: var(--border-color);
+  box-shadow: var(--her-shadow);
+}
+html body .form-section .section-head { color: var(--heading-color); }
+html body .form-control, html body .btn { border-radius: 8px; }
+html body .form-control:focus {
+  border-color: var(--her-link);
+  box-shadow: var(--focus-default);
+}
+html body .btn.btn-primary,
+html body .btn.btn-primary:active {
+  background: #f5b800 !important;
+  border-color: #f5b800;
+  color: #20252b !important;
+  --icon-stroke: #20252b;
+  --icon-fill: #20252b;
+}
+html body .btn.btn-primary:hover { background: #dfaa00 !important; border-color: #dfaa00; }
+html body .btn.btn-primary:focus-visible { outline: 2px solid var(--her-link); outline-offset: 2px; }
+html body .btn.btn-danger { background: #a52b2b; } /* White labels need a darker danger shade. */
+html body .nav-tabs .nav-link.active,
+html body .form-tabs-list .form-tabs .nav-item .nav-link.active {
+  color: var(--her-link);
+  border-bottom-color: #f5b800;
+}
+html body .list-row-container:hover .list-row { background: var(--fg-hover-color); }
+html body .form-grid, html body .datatable { border-color: var(--border-color); border-radius: 8px; }
+html body .form-grid .grid-heading-row { background: var(--control-bg); }
+html body .indicator-pill.green { --bg-green: #dcf4e9; }
+html body .indicator-pill.orange { --bg-orange: #ffead9; }
+html body .indicator-pill.red { --bg-red: #fce5e5; }
+html[data-theme="dark"] body .indicator-pill.green { --bg-green: #193e30; }
+html[data-theme="dark"] body .indicator-pill.orange { --bg-orange: #4b301f; }
+html[data-theme="dark"] body .indicator-pill.red { --bg-red: #4d292c; }
+
+html body .indicator.green { --indicator-dot-green: var(--her-success); }
+html body .indicator.orange { --indicator-dot-orange: var(--her-orange); }
+html body .indicator.red { --indicator-dot-red: var(--her-danger); }
+
+/* Flat shortcut cards and quieter surfaces keep dense ERP screens readable. */
+html body .navbar .navbar-home .app-logo { filter: none; }
+html body .page-head .title-text { font-weight: 650; letter-spacing: -.015em; }
+html body .widget.shortcut-widget-box {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: none;
+  background: var(--card-bg);
+}
+html body .widget.shortcut-widget-box:hover {
+  border-color: var(--her-link);
+  background: var(--fg-hover-color);
+}
+html body .widget.links-widget-box { box-shadow: none; }
+html body .widget-group .widget-group-head .widget-group-title { font-weight: 600; }
+html body .btn.btn-primary { box-shadow: 0 2px 4px rgba(85, 62, 0, .12); font-weight: 600; }
+html body .frappe-control .form-control {
+  border: 1px solid var(--border-color);
+  background-color: var(--fg-color);
+}
+html body .frappe-control .form-control:focus { border-color: var(--her-link); }
+html body .list-row-container { border-radius: 0; }
+html body .form-tabs-list { background: var(--card-bg); }
+html body .form-tabs-list .form-tabs .nav-item .nav-link { padding-block: 14px; }
+html body .modal-header { border-bottom: 1px solid var(--border-color); }
+html body .modal-footer { border-top: 1px solid var(--border-color); }
+html body :focus-visible { outline-color: var(--her-link); }
+@media (prefers-reduced-motion: reduce) {
+  html body .desk-sidebar .standard-sidebar-item { transition: none; }
+}
+html body .widget.shortcut-widget-box { padding: 10px 12px; min-height: 44px; }
+html body .widget.shortcut-widget-box .widget-title { font-size: 13px; font-weight: 500; }

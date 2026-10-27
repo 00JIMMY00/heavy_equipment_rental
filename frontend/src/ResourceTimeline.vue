@@ -1,4 +1,5 @@
 <script setup>
+import BrandedLoader from './BrandedLoader.vue'
 import { computed, ref, watch } from 'vue'
 import SearchSelect from './SearchSelect.vue'
 
@@ -244,6 +245,7 @@ function dateLabel(event) {
       </div>
       <div v-if="error" class="timeline-error" role="alert">{{ error }} <button type="button" @click="loadRange">Try again</button></div>
       <div class="timeline-scroll" :aria-busy="loading">
+        <div v-if="loading" class="her-loading-region"><BrandedLoader /></div>
         <div class="timeline-grid" :style="{ '--day-width': `${dayWidth}px`, '--track-width': `${totalWidth}px` }">
           <div class="timeline-row timeline-header"><div class="timeline-resource-head">{{ groupBy.toUpperCase() }} <span>RELATED DETAILS</span></div><div class="timeline-track timeline-dates"><div v-for="day in days" :key="day.key" class="timeline-day" :class="{ today: day.isToday, weekend: day.isWeekend }"><strong>{{ day.day }}</strong><small>{{ day.weekday }}</small></div></div></div>
           <div v-for="row in lanes" :key="row.id" class="timeline-row timeline-data-row" :style="{ height: `${row.height}px` }"><div class="timeline-resource"><strong :title="row.title">{{ row.title }}</strong><small :title="row.detail">{{ row.detail }}</small></div><div class="timeline-track timeline-lane"><span v-for="day in days" :key="day.key" class="timeline-cell" :class="{ today: day.isToday, weekend: day.isWeekend }"></span><button v-for="segment in row.segments" :key="segment.event.id" type="button" class="timeline-bar" :class="[segment.event.type, { draft: segment.event.isDraft, cancelled: segment.event.isDeclined }]" :style="{ left: `${segment.first * dayWidth + 3}px`, width: `${(segment.last - segment.first + 1) * dayWidth - 6}px`, top: `${10 + segment.lane * 27}px` }" :title="`${segment.event.title} · ${segment.event.status}`" @click="selected = segment.event">{{ segment.event.title }}</button></div></div>

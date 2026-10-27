@@ -1,0 +1,38 @@
+/* Scope public-page styling to Frappe's existing login screen. */
+html body:has(#page-login) {
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+html body:has(#page-login) .navbar { background: #20252b; border-bottom-color: #424a53; }
+html body:has(#page-login) .navbar a { color: #edf0f3; }
+html body #page-login { background: var(--bg-color); color: var(--text-color); }
+html body #page-login .page-card-head .app-logo {
+  width: auto;
+  height: auto;
+  max-width: min(160px, 55vw);
+  max-height: 160px;
+  object-fit: contain;
+}
+html body #page-login .page-card-head h4 { color: var(--heading-color); font-weight: 700; }
+html body #page-login .page-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--her-shadow);
+}
+html body #page-login .form-control {
+  border-radius: 8px;
+  border-color: var(--border-color);
+  background: var(--control-bg);
+  color: var(--text-color);
+}
+html body #page-login .form-control:focus { border-color: var(--her-link); box-shadow: var(--focus-default); }
+html body #page-login .btn-primary {
+  background: #f5b800;
+  border-color: #f5b800;
+  color: #20252b;
+  border-radius: 8px;
+}
+html body #page-login .btn-primary:hover { background: #dfaa00; border-color: #dfaa00; }
+html body #page-login a { color: var(--her-link); }
+html body #page-login :focus-visible { outline: 2px solid var(--her-link); outline-offset: 2px; }

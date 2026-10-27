@@ -4,10 +4,25 @@ app_publisher = "jimmy"
 app_description = "Crane assignments, timesheets, maintenance and direct invoicing"
 app_email = "j@gmail.com"
 app_license = "mit"
-app_include_css = ["/assets/heavy_equipment_rental/css/crane_availability.css"]
+app_logo_url = "/assets/heavy_equipment_rental/branding/logo.png"
+app_include_css = [
+    "/assets/heavy_equipment_rental/css/crane_availability.css",
+    "/assets/heavy_equipment_rental/css/palette.css",
+    "/assets/heavy_equipment_rental/css/loaders.css",
+    "/assets/heavy_equipment_rental/css/industrial.css",
+]
+web_include_css = [
+    "/assets/heavy_equipment_rental/css/palette.css",
+    "/assets/heavy_equipment_rental/css/loaders.css",
+    "/assets/heavy_equipment_rental/css/login.css",
+]
+website_context = {
+    "favicon": "/assets/heavy_equipment_rental/branding/favicon.ico",
+    "splash_image": "/assets/heavy_equipment_rental/branding/crane-loader.gif",
+}
 required_apps = ["erpnext", "arab_erp_theme"]
-after_install = "heavy_equipment_rental.setup.execute"
-after_migrate = "heavy_equipment_rental.setup.execute"
+after_install = ["heavy_equipment_rental.setup.execute", "heavy_equipment_rental.branding.apply_branding"]
+after_migrate = ["heavy_equipment_rental.setup.execute", "heavy_equipment_rental.branding.apply_branding"]
 
 doc_events = {
 	"Journal Entry": {

@@ -19,3 +19,7 @@ As of 2026-10-22:
 - Enabled title display for the shared Expense Entry Type links so Expense Entry expense rows show the type name instead of its ID.
 
 For the next change: inspect `git status` first. Use the commands in [README.md](../README.md) for migration and tests, and update this page with meaningful new milestones.
+
+2026-10-27: Added the industrial yellow/graphite palette, Desk/login styling, supplied equipment emblem and matching favicons in HER. The temporary shared-theme edits were restored; pre-existing shared-app expense work was preserved. The existing Frappe freeze overlay shows the supplied crane GIF and uses a static frame for reduced motion. No workspace, schema, navigation or rental workflow changes. See [THEME.md](THEME.md) for assets, deployment and verification.
+
+2026-10-27 refinement: inset and aligned sidebar items, replaced solid yellow selection with a restrained amber active state, and flattened shortcut cards. The actual crane GIF now powers startup/post-login splash, native loading regions and calendar/timeline loading states, with reduced-motion still frames. Workspace records and navigation are unchanged; all changes remain in HER.

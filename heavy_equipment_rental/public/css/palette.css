@@ -1,0 +1,76 @@
+/* Shared Frappe v15 tokens. Explicit dark values keep the native theme switcher. */
+html:root,
+html[data-theme="light"] {
+  color-scheme: light;
+  --her-yellow: #f5b800;
+  --her-graphite: #20252b;
+  --her-steel: #65717d;
+  --her-orange: #e87924;
+  --her-success: #28a879;
+  --her-danger: #dc5555;
+  --success: var(--her-success);
+  --danger: var(--her-danger);
+  --warning: var(--her-orange);
+  --primary: var(--her-yellow);
+  --primary-color: var(--her-yellow);
+  --btn-primary: var(--her-yellow);
+  --border-primary: var(--her-yellow);
+  --bg-color: #f5f6f7;
+  --fg-color: #ffffff;
+  --card-bg: #ffffff;
+  --control-bg: #f0f2f4;
+  --control-bg-on-gray: #e9edf0;
+  --disabled-control-bg: #f0f2f4;
+  --navbar-bg: var(--her-graphite);
+  --text-color: var(--her-graphite);
+  --heading-color: var(--her-graphite);
+  --text-muted: #596572;
+  --text-light: #596572;
+  --border-color: #dce1e5;
+  --dark-border-color: #b8c1c9;
+  --sidebar-select-color: #fff0bf;
+  --fg-hover-color: #f0f2f4;
+  --btn-default-hover-bg: #e4e8ec;
+  --her-link: #795900;
+  --her-shadow: 0 3px 14px rgba(32, 37, 43, .06);
+  --border-radius: 8px;
+  --border-radius-md: 10px;
+  --border-radius-lg: 12px;
+  --focus-default: 0 0 0 3px rgba(121, 89, 0, .3);
+  /* Stronger foregrounds retain contrast for small status text. */
+  --text-on-green: #146747;
+  --text-on-orange: #93400d;
+  --text-on-red: #a52b2b;
+  --text-on-yellow: #795900;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #f5b800;
+  --primary-color: #f5b800;
+  --btn-primary: #f5b800;
+  --border-primary: #f5b800;
+  --bg-color: #171b20;
+  --fg-color: #20252b;
+  --card-bg: #20252b;
+  --control-bg: #2b323a;
+  --control-bg-on-gray: #303943;
+  --disabled-control-bg: #292f36;
+  --navbar-bg: #15191e;
+  --text-color: #edf0f3;
+  --heading-color: #f5f6f7;
+  --text-muted: #b2bdc7;
+  --text-light: #b2bdc7;
+  --border-color: #3c4651;
+  --dark-border-color: #596572;
+  --sidebar-select-color: #494025;
+  --fg-hover-color: #2b323a;
+  --btn-default-hover-bg: #3c4651;
+  --her-link: #f5ca4c;
+  --her-shadow: 0 3px 14px rgba(0, 0, 0, .16);
+  --focus-default: 0 0 0 3px rgba(245, 184, 0, .4);
+  --text-on-green: #78d7b3;
+  --text-on-orange: #ffb57d;
+  --text-on-red: #ffaaaa;
+  --text-on-yellow: #f5ca4c;
+}
