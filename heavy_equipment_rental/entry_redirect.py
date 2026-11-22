@@ -10,4 +10,4 @@ def redirect_crane_operations_entry():
         and request.path in {"/", "/app", "/app/"}
         and not frappe.form_dict.get("cmd")
     ):
-        abort(redirect("/app/crane-operations", code=302))
+        abort(redirect("/app/crane-overview", code=302))

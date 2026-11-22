@@ -9,8 +9,9 @@ app_include_css = [
 	"/assets/heavy_equipment_rental/css/crane_availability.css",
 	"/assets/heavy_equipment_rental/css/industrial_tokens.css?v=20261116-panorama-v2",
 	"/assets/heavy_equipment_rental/css/industrial_desk.css?v=20261122-distribution-details",
-	"/assets/heavy_equipment_rental/css/operations_workspace.css?v=20261117-payment-green",
+	"/assets/heavy_equipment_rental/css/operations_workspace.css?v=20261122-desk",
 	"/assets/heavy_equipment_rental/css/industrial_loading.css",
+	"/assets/heavy_equipment_rental/css/operations_shell.css?v=20261122-desk",
 ]
 web_include_css = [
 	"/assets/heavy_equipment_rental/css/industrial_tokens.css?v=20261116-panorama-v2",
@@ -100,7 +101,7 @@ doctype_js = {
     "Payment Entry": "public/js/partner_payment.js",
 }
 
-app_include_js = ["/assets/heavy_equipment_rental/js/operations_workspace.js?v=20261117-sidebar-closed", "/assets/heavy_equipment_rental/js/rental_cancellation.js?v=20261121-grouped"]
+app_include_js = ["/assets/heavy_equipment_rental/js/operations_workspace.js?v=20261122-desk", "/assets/heavy_equipment_rental/js/rental_cancellation.js?v=20261121-grouped"]
 
 
 override_whitelisted_methods = {
@@ -108,6 +109,7 @@ override_whitelisted_methods = {
 }
 
 app_include_js.append("/assets/heavy_equipment_rental/js/employee_entry.js?v=20261117-1")
+app_include_js.append("/assets/heavy_equipment_rental/js/operations_shell.js?v=20261122-desk")
 
 before_request = [
     "heavy_equipment_rental.entry_redirect.redirect_crane_operations_entry",

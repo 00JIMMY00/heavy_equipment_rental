@@ -12,8 +12,7 @@ class CraneDistributionDashboard {
         this.search = '';
         this.ready = false;
         this.root = $(`<div class="cdd" dir="rtl">
-            <section class="cdd-hero"><div><span class="cdd-eyebrow">متابعة مالية • توزيع الأرباح</span><h2>المستحقات والشراكة</h2><p>من تفاصيل الاتفاق إلى السداد، صورة واضحة لكل تسوية.</p></div><span class="cdd-count">—</span></section>
-            <section class="cdd-panel"><div class="cdd-filter-head"><h3>حدد نطاق المتابعة</h3><button class="btn btn-default btn-sm" data-action="reset">إعادة ضبط الفلاتر</button></div><div class="cdd-filters"></div><details><summary>فلاتر المستندات والأطراف</summary><div class="cdd-advanced cdd-filters"></div></details></section>
+            <section class="cdd-panel"><div class="cdd-filter-head"><h3>حدد نطاق المتابعة <span class="cdd-count">—</span></h3><button class="btn btn-default btn-sm" data-action="reset">إعادة ضبط الفلاتر</button></div><div class="cdd-filters"></div><details><summary>فلاتر المستندات والأطراف</summary><div class="cdd-advanced cdd-filters"></div></details></section>
             <div class="cdd-feedback" role="status" aria-live="polite"></div>
             <div class="cdd-results"></div>
         </div>`).appendTo(page.main);

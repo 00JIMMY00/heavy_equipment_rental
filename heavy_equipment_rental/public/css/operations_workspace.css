@@ -1,6 +1,4 @@
 /* Reference-inspired skin over the native, editable Workspace grid. */
-body.her-operations-reference { --her-canvas: #fff; --her-shadow: 0 1px 2px rgb(25 51 94 / 5%); }
-html[data-theme="dark"] body.her-operations-reference { --her-canvas: #111827; }
 body.her-operations-reference .page-container > .container,
 body.her-operations-reference .page-head .container { width: 100%; max-width: none; padding-inline: 20px; }
 body.her-operations-reference .layout-main-section-wrapper { margin-inline: 0; }
@@ -9,11 +7,11 @@ body.her-operations-reference .page-title .title-text { font-size: 18px; color: 
 
 /* The open header and sidebar share a flush edge and the same width. */
 body.her-operations-reference #page-Workspaces {
-  --her-nav-surface: #172b4d;
-  --her-nav-hover: #223b61;
-  --her-nav-active: #29476f;
-  --her-nav-text: #edf3fc;
-  --her-nav-muted: #b5c6e0;
+  --her-nav-surface: #191c21;
+  --her-nav-hover: #292c32;
+  --her-nav-active: #514122;
+  --her-nav-text: #f3f3f4;
+  --her-nav-muted: #c8cbd1;
   --her-nav-accent: #ffd36a;
   --her-nav-width: clamp(248px, 17vw, 280px);
 }
@@ -226,8 +224,8 @@ body.her-operations-reference .ce-paragraph:has(.her-overview-title)::before {
   width: 46px;
   height: 46px;
   font-size: 29px;
-  color: #2864ed;
-  background: #e7eeff;
+  color: var(--her-accent-text);
+  background: var(--her-accent-soft);
   border-radius: 13px;
 }
 .her-overview-title { font-size: 20px; font-weight: 700; color: var(--her-heading); }
@@ -248,7 +246,7 @@ body.her-operations-reference .shortcut-widget-box {
 body.her-operations-reference .shortcut-widget-box .widget-title { font-weight: 500; font-size: 12px; }
 body.her-operations-reference .shortcut-widget-box .widget-title::before {
   content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
-  background: var(--section-accent, #2864ed); margin-inline-end: 8px;
+  background: var(--section-accent, var(--her-accent-text)); margin-inline-end: 8px;
 }
 body.her-operations-reference .shortcut-widget-box:not(.edit-mode) .widget-control { display: none; }
 body.her-operations-reference .links-widget-box {
@@ -260,7 +258,7 @@ body.her-operations-reference .links-widget-box {
 }
 body.her-operations-reference .links-widget-box .widget-head { margin: 0 0 10px; padding: 0 0 12px; border-bottom: 1px solid var(--her-line); }
 body.her-operations-reference .links-widget-box .widget-title { font-size: 13px; font-weight: 700; color: var(--her-heading); }
-body.her-operations-reference .links-widget-box .widget-title::before { content: ''; display: inline-block; width: 9px; height: 9px; margin-inline-end: 8px; border-radius: 3px; background: var(--section-accent, #2864ed); }
+body.her-operations-reference .links-widget-box .widget-title::before { content: ''; display: inline-block; width: 9px; height: 9px; margin-inline-end: 8px; border-radius: 3px; background: var(--section-accent, var(--her-accent-text)); }
 body.her-operations-reference .links-widget-box .link-item { display: flex; align-items: center; gap: 9px; min-height: 38px; padding: 8px 5px; border-bottom: 1px solid var(--her-subtle); border-radius: 0 0 9px 9px; font-size: 12px; }
 body.her-operations-reference .link-content { display: flex; flex: 1; align-items: center; min-width: 0; }
 body.her-operations-reference .link-text { flex: 1; white-space: normal; }
@@ -299,25 +297,14 @@ body.her-operations-reference .links-widget-box .link-item:is(
   [href="/app/sales-invoice"],
   [href="/app/purchase-invoice"]
 ) {
-  --her-frequent-bg: #edf3ff;
-  --her-frequent-text: #254da6;
-  --her-frequent-line: #cddcff;
-  background: var(--her-frequent-bg);
-  color: var(--her-frequent-text);
-  border: 1px solid var(--her-frequent-line);
-  border-inline-start: 3px solid #4169d1;
+  background: var(--her-field);
+  color: var(--her-ink);
+  border: 1px solid var(--her-line);
+  border-inline-start: 3px solid var(--her-yellow);
   border-radius: 8px;
   margin-block: 4px;
   padding-inline: 8px;
   font-weight: 650;
-}
-html[data-theme="dark"] body.her-operations-reference .links-widget-box .link-item:is(
-  [href="/app/crane"], [href="/app/crane-timesheet"], [href="/app/crane-maintenance"],
-  [href="/app/grouped-expense"], [href="/app/sales-invoice"], [href="/app/purchase-invoice"]
-) {
-  --her-frequent-bg: #243757;
-  --her-frequent-text: #c6d8ff;
-  --her-frequent-line: #39547c;
 }
 body.her-operations-reference .link-item:is(
   [href="/app/crane"], [href="/app/crane-timesheet"], [href="/app/crane-maintenance"],

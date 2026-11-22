@@ -1,5 +1,9 @@
 # Current decisions
 
+## 2026-11-22 — Crane Operations presentation
+
+Use an app-owned Desk Page for the operations overview. For users with access to Crane Operations, apply its navigation, palette and spacing to native Desk lists, forms, trees, query reports and workspaces, including direct links. Keep native controls and place contextual filters and document tools on the trailing side of desktop records. Derive dispatch status from bookings, operational condition and recorded shifts. Read revenue and receivables from the existing company reports. Draft creation, approval and posting stay in their native forms. The saved workspace supplies the report directory and keeps its site-defined access.
+
 ## 2026-11-22 — Crane Operations reports
 
 Keep Rental Profitability and Crane Profit Distribution under Operational Reports. Use Treasury Balances and Mode of Payment Statement for routine treasury work. Keep Treasury Workbook searchable for custody reconciliation and workbook-format exports.

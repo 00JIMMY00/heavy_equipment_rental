@@ -1,8 +1,24 @@
-# Crane Operations workspace
+# Crane Operations
 
-Open **Crane Operations** (`/app/crane-operations`). The latest layout has a shallow crane panorama and seven section cards in four desktop columns. The cards contain compact icon/link rows, colored headings and permission-filtered record counts. Mobile layouts stack the native blocks.
+## Operations overview
 
-The workspace navigation starts closed on a fresh page load. The menu button beside the page title opens it; your toggle choice is preserved during subsequent workspace updates. The title area and sidebar share a straight edge and a continuous navy background. On desktop the full-height sidebar scrolls independently. On mobile you can close the panel with the menu button, Escape, a navigation link, or a tap outside the panel.
+Open `/app/crane-overview` or the site root. **New assignment** opens a Rental Contract. **New timesheet** opens a Crane Timesheet. From a booking, **Add hours** opens a visible draft covering today when one exists. Otherwise the action opens a new Timesheet with the crane, contract, customer, site, day and booking rate filled in. **Start rental** opens the same work-entry form. Saving and submitting use the native document workflows.
+
+- **Fleet** counts readable cranes. In service and Inactive use the crane’s operational condition. A current booking is On hire once a non-cancelled Timesheet records positive work or overtime within that booking through today. Before the first recorded work it is Reserved. A crane with a booking whose contract or work details are inaccessible can show as Booked. A user without contract read access sees Operational in place of bookable availability.
+- **Today’s assignments** shows one row per visible, non-cancelled booking covering the site date. The tabs and crane/customer filters apply together, with five results per page. Operators come from today’s shifts. A dated downtime entry counts as a log. An overnight shift ending exactly at midnight belongs to the previous day.
+- **Action required** opens bookings missing today’s log, planned repairs with a start date through today, overdue company receivables, or draft partner settlements. The service count is distinct cranes. The review link opens their maintenance records.
+- **Financial overview** uses the selected company’s currency. Rental revenue matches Total Income in Crane Rental Profitability for the month through the reporting date. Awaiting collection uses the Simple Receivable Summary payment-ledger balance at month end, or today for the current month. Partner settlements sums the external distribution on currently draft settlements with posting dates in the selected period. The separate action queues always use current data.
+- Use **Refresh data** to reload the overview. **Reports** lists permitted reports from the site’s saved workspace. The native Desk search, notifications and user menu are available from the top bar. On narrow screens, the menu button opens the sidebar.
+
+The same header and rail follow you into invoices, rental records and reports. The breadcrumb on a saved document links back to its list. In English, native filters and document tools sit on the right. In Arabic, they sit on the left. Use the panel button beside the page actions to toggle them. On phones the top menu opens app navigation and the page panel button opens record tools. Both light and dark Desk themes are supported.
+
+On an existing v15 bench, deploy the updated app and run `bench --site YOUR_SITE migrate` to register the Desk Page, then reload Desk. The standard app public-assets path serves the sidebar and icons. No rental data migration is needed for this dashboard.
+
+## Editable workspace directory
+
+Open **Workspace** in the overview breadcrumb, or visit `/app/crane-operations`. The directory has a shallow crane panorama and seven section cards in four desktop columns. The cards contain compact icon/link rows, colored headings and permission-filtered record counts. Mobile layouts stack the native blocks.
+
+The workspace navigation starts closed on a fresh page load. The menu button beside the page title opens it; your toggle choice is preserved during subsequent workspace updates. The title area and sidebar share a straight edge and a continuous charcoal background. On desktop the full-height sidebar scrolls independently. On mobile you can close the panel with the menu button, Escape, a navigation link, or a tap outside the panel.
 
 ## Edit on your site
 

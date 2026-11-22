@@ -1,6 +1,9 @@
 /* Enhance native Workspace blocks; the native editor remains the source of truth. */
 (() => {
-  const route = 'Workspaces/Crane Operations';
+  function isOperationsWorkspace() {
+    const [view, workspace] = frappe.get_route() || [];
+    return view === 'Workspaces' && workspace === 'Crane Operations';
+  }
   const colors = ['#2864ed', '#813df5', '#059669', '#f5660b', '#0891b2', '#db2777', '#5546ed', '#0d9488'];
   const mobileNavigation = window.matchMedia('(max-width: 991px)');
   let workspaceNavigation;
@@ -25,9 +28,8 @@
     panel.setAttribute('aria-label', __('All workspaces'));
     toggle.setAttribute('aria-controls', panel.id);
 
-    const active = () => frappe.get_route_str() === route;
     const sync = () => {
-      if (!active()) {
+      if (!isOperationsWorkspace()) {
         toggle.removeAttribute('aria-expanded');
         content.inert = false;
         return;
@@ -44,7 +46,7 @@
       sync();
     };
     toggle.addEventListener('click', event => {
-      if (!active()) return;
+      if (!isOperationsWorkspace()) return;
       event.stopImmediatePropagation();
       if (mobileNavigation.matches) panel.classList.toggle('her-workspace-nav-open');
       else $(column).toggle();
@@ -52,10 +54,10 @@
     }, true);
     scrim.addEventListener('click', () => close(true));
     panel.addEventListener('click', event => {
-      if (active() && mobileNavigation.matches && event.target.closest('.item-anchor')) close();
+      if (isOperationsWorkspace() && mobileNavigation.matches && event.target.closest('.item-anchor')) close();
     });
     document.addEventListener('keydown', event => {
-      if (active() && event.key === 'Escape' && panel.classList.contains('her-workspace-nav-open')) {
+      if (isOperationsWorkspace() && event.key === 'Escape' && panel.classList.contains('her-workspace-nav-open')) {
         event.preventDefault();
         event.stopPropagation();
         close(true);
@@ -66,7 +68,7 @@
   }
 
   function localizeLinkStatus() {
-    if (frappe.boot.lang !== 'ar') return;
+    if (frappe.boot?.lang !== 'ar') return;
     document.querySelectorAll('.awesomplete .visually-hidden[role="status"]').forEach(el => {
       const value = el.textContent.trim();
       let translated;
@@ -81,7 +83,7 @@
   function enhance() {
     scheduled = false;
     localizeLinkStatus();
-    const active = frappe.get_route_str() === route;
+    const active = isOperationsWorkspace();
     document.body.classList.toggle('her-operations-reference', active);
     if (!active) {
       workspaceNavigation?.close();

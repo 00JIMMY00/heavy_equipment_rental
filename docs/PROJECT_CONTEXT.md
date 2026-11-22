@@ -1,5 +1,9 @@
 # Project context
 
+## 2026-11-22 — Crane Operations overview
+
+The site landing page is the live Desk overview at `/app/crane-overview`. Its rail connects rental operations, finance and reports. The editable workspace remains at `/app/crane-operations`. See [the operations guide](WORKSPACE.md).
+
 ## Timesheet amendments
 
 On Amend, the new Timesheet clears inherited payroll expense, invoice and settlement links before Frappe validates them. The cancelled original retains its history. The replacement keeps its driver earnings and links back through Amended From.

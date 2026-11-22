@@ -1,5 +1,13 @@
 # Progress
 
+## 2026-11-22 — Native Desk views
+
+Matched the operations overview and native record screens on cranes-dev3. The invoice browser regression covers filtering, selection, form tabs, new draft entry, report filters, voucher drill-downs and both mobile menus. Checked English and Arabic layouts down to 320 px, the dark palette and direct Desk entry. All ten tests in the overview and rental workflow suites passed.
+
+## 2026-11-22 — Crane Operations dashboard
+
+Migrated the new Desk Page on cranes-dev3. Verified live booking rows, fleet and finance drill-downs, timesheet defaults, report navigation, and English and Arabic responsive layouts in Chrome. Four dashboard integration tests cover booking activity, overnight work, downtime, restricted visibility, Guest denial and financial period scope. The browser regression exercises pagination, empty results, failed requests and retry. All 51 tests across the dashboard, Rental Contract, Timesheet, Simple Receivable Summary and Crane Rental Profitability suites passed.
+
 Crane Profit Distribution links crane names to their records, highlights focused and hovered rows, and opens source or participant breakdowns from settlement amounts. Participant summaries drill into settlement allocations.
 
 ## Rental profitability drill-downs

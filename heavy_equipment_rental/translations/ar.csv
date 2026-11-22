@@ -1424,3 +1424,76 @@ Shares by participant,الحصص حسب المشارك
 {0} (latest 12 months),{0} (آخر 12 شهراً)
 {0} (10 largest by amount),{0} (أكبر 10 حسب المبلغ)
 "Amounts use posting dates and company currency. Income excludes invoice taxes. Costs include posted hire, linked expense payments, repairs and attributed journals. Driver salary enters costs when a linked payment posts.",تعرض المبالغ حسب تاريخ الترحيل وبعملة الشركة. الإيراد يستبعد ضرائب الفواتير. تشمل التكاليف إيجار المعدات والمصروفات المدفوعة المرتبطة والإصلاحات والقيود المنسوبة. يدخل راتب السائق ضمن التكاليف عند ترحيل دفعة مرتبطة.
+Overview,نظرة عامة
+Crane management,إدارة الأوناش
+Fleet,الأسطول
+Assignments,عقود الإيجار
+Service,الصيانة
+Invoices,الفواتير
+Expenses,المصروفات
+Partner settlements,تسويات الشركاء
+Finance,المالية
+Workspace,مساحة العمل
+Open navigation,فتح قائمة التنقل
+Close navigation,إغلاق قائمة التنقل
+Search anything...,ابحث هنا...
+Crane Operations Overview,نظرة عامة على عمليات الونش
+New assignment,عقد إيجار جديد
+New timesheet,تايم شيت جديد
+Total cranes,إجمالي الأوناش
+On hire,قيد التأجير
+In service,قيد الصيانة
+Booked,محجوز
+Today’s assignments,عقود إيجار اليوم
+All assignments,كل العقود
+In progress,قيد التنفيذ
+Assignment status,حالة عقد الإيجار
+Filter,تصفية
+Customer / site,العميل / الموقع
+Operator,السائق
+Next action,الإجراء التالي
+Add hours,إضافة ساعات
+Start rental,بدء الإيجار
+View contract,عرض العقد
+View all,عرض الكل
+Showing {0} of {1} assignments,عرض {0} من {1} عقود
+Previous page,الصفحة السابقة
+Next page,الصفحة التالية
+No assignments match these filters.,لا توجد عقود تطابق عوامل التصفية.
+No cranes are booked for today.,لا توجد أوناش محجوزة اليوم.
+Clear filters,إلغاء التصفية
+Action required,إجراءات مطلوبة
+Missing timesheets,تايم شيت غير مسجل
+Service due,صيانة مستحقة
+Overdue invoices,فواتير متأخرة
+{0} need your review,{0} بحاجة إلى المراجعة
+1 needs your review,حالة واحدة بحاجة إلى المراجعة
+{0} cranes due,{0} أوناش مستحقة للصيانة
+1 crane due,ونش واحد مستحق للصيانة
+{0} awaiting payment,{0} بانتظار السداد
+{0} drafts for review,{0} مسودات للمراجعة
+1 draft for review,مسودة واحدة للمراجعة
+{0} overdue invoices,{0} فواتير متأخرة
+1 overdue invoice,فاتورة واحدة متأخرة
+Open service,عرض الصيانة
+View invoices,عرض الفواتير
+Financial overview,نظرة مالية عامة
+Financial month,شهر التقرير المالي
+Rental revenue,إيرادات التأجير
+Awaiting collection,بانتظار التحصيل
+This month,هذا الشهر
+Selected month,الشهر المحدد
+No review queues available.,لا توجد إجراءات متاحة للمراجعة.
+Fleet data is unavailable for your account.,بيانات الأسطول غير متاحة لحسابك.
+Assignment data is unavailable for your account.,بيانات العقود غير متاحة لحسابك.
+Financial data is unavailable for your account.,البيانات المالية غير متاحة لحسابك.
+Could not load this section.,تعذر تحميل هذا القسم.
+Loading…,جارٍ التحميل…
+Retry,إعادة المحاولة
+Rental reports,تقارير التأجير
+No reports available.,لا توجد تقارير متاحة.
+{0} t,{0} طن
+Choose the current month or an earlier month.,اختر الشهر الحالي أو شهراً سابقاً.
+You do not have access to the Crane Operations workspace.,لا تملك صلاحية الوصول إلى مساحة عمل عمليات الونش.
+View timesheet,عرض تايم شيت
+Refresh data,تحديث البيانات

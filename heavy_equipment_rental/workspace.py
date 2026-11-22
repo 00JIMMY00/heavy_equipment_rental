@@ -117,9 +117,7 @@ def remove_report_link(report_name):
         frappe.clear_document_cache("Workspace", workspace.name)
 
 
-@frappe.whitelist()
-def get_operations_counts():
-    """Counts for this workspace's visible DocType links, using user permissions."""
+def operations_workspace():
     workspace = frappe.get_doc("Workspace", "Crane Operations")
     workspace.check_permission("read")
     from frappe.desk.desktop import Workspace
@@ -128,6 +126,13 @@ def get_operations_counts():
     visible = Workspace(workspace.as_dict(), minimal=True)
     if not visible.is_permitted():
         frappe.throw(frappe._("Not permitted"), frappe.PermissionError)
+    return workspace
+
+
+@frappe.whitelist()
+def get_operations_counts():
+    """Counts for this workspace's visible DocType links, using user permissions."""
+    workspace = operations_workspace()
     result = {}
     for row in workspace.links:
         if row.type != "Link" or row.link_type != "DocType" or row.link_to in result:

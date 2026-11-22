@@ -1,8 +1,8 @@
 # Heavy Equipment Rental
 
-Crane rentals for Frappe/ERPNext. Install `arab_erp_theme` first for the shared expense models. HER supplies its own industrial theme and branding. Start from **Crane Operations → Cranes → Operations**. The Crane is the main hub for bookings, work, repairs, Assets and owner settlements. Rental Contract-first and Timesheet-first entry remain available. ERPNext's native Project is independent of this workflow.
+Crane rentals for Frappe/ERPNext. Install `arab_erp_theme` first for the shared expense models. HER supplies its own industrial theme and branding. Start from **Crane Operations → Fleet**. The Crane is the main hub for bookings, work, repairs, Assets and owner settlements. Rental Contract-first and Timesheet-first entry remain available. ERPNext's native Project is independent of this workflow.
 
-On every site with HER installed, opening `/`, `/app`, or `/app/` takes users to Crane Operations. Frappe sends guests through sign-in and retains direct document and report links.
+Opening `/`, `/app`, or `/app/` takes users to the Crane Operations overview at `/app/crane-overview`. It shows today’s bookings, fleet availability, service and timesheet queues, and company financials. The sidebar opens native lists, forms and reports. **Workspace** in the breadcrumb opens the editable Crane Operations directory at `/app/crane-operations`. Frappe handles sign-in and direct document links. See [dashboard controls and financial definitions](docs/WORKSPACE.md).
 
 ## Native workflow redesign
 
