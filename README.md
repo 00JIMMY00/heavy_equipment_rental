@@ -125,6 +125,8 @@ On Grouped Expense, select a Crane and a Timesheet to charge that specific job. 
 
 ## Treasury transfers
 
+Use Frappe's **Data Import** to upload Treasury Transactions from a spreadsheet. Include the company, posting date, both payment modes, and amount. Imports create drafts by default. **Submit After Import** posts the corresponding Journal Entries and requires the usual accounting permissions.
+
 Open **Treasury Transaction** from Desk search or the **Treasury Transactions** shortcut in Crane Operations. Select the **Company**, **Posting Date**, **From Mode of Payment**, and **To Mode of Payment**, then enter a positive **Amount**. Each payment mode displays its default account for the selected company in a read-only field. The two accounts must be different, enabled, non-group accounts in company currency. Eligible accounts include Cash, Bank and accounts designated through **Treasury Balance Type** for custody, employee advances or owner current balances.
 
 Expand **Additional Details** to enter an optional **Cost Center**, reference number/date, description or recipient. The cost center must be enabled and non-group in the selected company and is copied to both Journal Entry rows. Saving keeps a draft. **Submit** automatically creates and submits a native Journal Entry that credits the source and debits the destination, then links it to the transfer. It also copies the reference and description to the journal. Normal Treasury Transaction and Journal Entry accounting permissions apply. Posting failures roll back the submission.

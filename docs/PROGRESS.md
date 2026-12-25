@@ -2,6 +2,7 @@
 
 | Date | Development-site milestone |
 | --- | --- |
+| 2026-11-28 | Enabled Data Import for Treasury Transaction on cranes-dev3. Verified CSV import as a draft and with Journal Entry posting on submission in a rolled-back transaction. All 17 treasury and rental workflow tests passed. |
 | 2026-11-27 | Migrated cranes-dev3 for HER holiday dates and Timesheet row colors. Verified both color pickers, holiday and zero-hour styling in Chrome, and all six rental workflow tests. |
 | 2026-11-27 | Added operating repair stock issues to Crane Expense Report under the crane selected on Maintenance. Reconciled two existing issues on cranes-dev3 and checked the document links in Chrome. All 22 maintenance posting and expense report tests passed in isolated runs using the site's default company. |
 | 2026-11-27 | Migrated cranes-dev3 for transfers between payment modes. Chrome verified the two selectors, read-only accounts for the selected company and collapsed optional details. All 45 treasury, payment statement, workbook, expense, demo and rental workflow tests passed. |
